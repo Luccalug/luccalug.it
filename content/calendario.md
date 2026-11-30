@@ -1,7 +1,7 @@
 ---
 title: "Calendario"
 # Aggiornare quando si aggiungono o cambiano eventi: è anche il DTSTAMP di calendario.ics.
-lastmod: 2026-11-16
+lastmod: 2026-11-30
 description: "Calendario degli eventi e incontri del Luccalug"
 outputs:
   - HTML
@@ -89,6 +89,12 @@ events:
     location: "Polo Tecnologico Lucchese, via della Chiesa XXXII traversa I 231, Sorbano del Giudice, Lucca"
     description: "Serata su Reticulum a cura di Mugnozzo: lo stack di rete libero per costruire reti decentralizzate, cifrate e resilienti, oltre Internet e senza infrastrutture centralizzate"
     url: "/blog/2026/11/reticulum-ripensare-la-rete/"
+  - date: "2026-11-30"
+    status: cancelled
+    description: "La sede al Foro Boario non è agibile"
+  - date: "2026-12-07"
+    status: cancelled
+    description: "La sede al Foro Boario non è agibile"
 ---
 
 ## 📅 Prossimi Eventi
