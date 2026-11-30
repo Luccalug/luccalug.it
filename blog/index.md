@@ -4,6 +4,7 @@
 Tutte le novità, gli eventi e gli articoli del Linux User Group di Lucca.
 
 
+- [Sede ancora non agibile: annullati gli incontri del 30 novembre e del 7 dicembre](https://luccalug.it/blog/2026/11/sede-non-agibile-annullati-30-novembre-7-dicembre/index.md) (30/11/2026)
 - [Sede non agibile: salta l'incontro del 16 novembre, Reticulum cambia sede](https://luccalug.it/blog/2026/11/sede-non-agibile-reticulum-cambia-sede/index.md) (16/11/2026)
 - [Reticulum: ripensare la rete](https://luccalug.it/blog/2026/11/reticulum-ripensare-la-rete/index.md) (04/11/2026)
 - [Linux Day 2026: il programma è completo, ci vediamo sabato 24 ottobre a Prato!](https://luccalug.it/blog/2026/10/linux-day-2026-programma-completo/index.md) (18/10/2026)
