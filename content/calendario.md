@@ -1,7 +1,7 @@
 ---
 title: "Calendario"
 # Aggiornare quando si aggiungono o cambiano eventi: è anche il DTSTAMP di calendario.ics.
-lastmod: 2026-11-30
+lastmod: 2026-12-14
 description: "Calendario degli eventi e incontri del Luccalug"
 outputs:
   - HTML
@@ -93,6 +93,9 @@ events:
     status: cancelled
     description: "La sede al Foro Boario non è agibile"
   - date: "2026-12-07"
+    status: cancelled
+    description: "La sede al Foro Boario non è agibile"
+  - date: "2026-12-14"
     status: cancelled
     description: "La sede al Foro Boario non è agibile"
 ---
